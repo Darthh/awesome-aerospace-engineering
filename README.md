@@ -45,6 +45,7 @@
 - **[X-Plane](https://www.x-plane.com/)** - A professional-grade flight simulator for designing and testing aircraft.
 - **[Simulink Aerospace Blockset](https://www.mathworks.com/products/aerospace.html)** - A MATLAB/Simulink toolset for simulating aerospace systems.
 - **[JSBSim](https://jsbsim.sourceforge.io/)** - An open-source flight dynamics model for aerospace simulation.
+- **[Kestrel Autonomy](https://kestrel-autonomy.com/)** - An open-source UAV navigation simulator for GPS-denied flight, GNSS jamming and sensor failures.
 
 ## Spacecraft Design and Orbital Mechanics
 
